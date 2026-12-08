@@ -59,7 +59,7 @@ module tb;
     end
 
 endmodule
-<img width="1920" height="1080" alt="Screenshot 2026-11-21 152815" src="https://github.com/user-attachments/assets/1a77982e-aba6-431b-9d6a-826eee05c57d" />
+
 
 
     
